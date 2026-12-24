@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="wt">
+  <title id="wt">Wins: Winner, Red Bull Basement Hackathon 2024 with VibeOut. 2nd runner-up, Enduraverse'25, top 6 teams across India, with OnBoardX. Qualified twice, Smart India Hackathon internal round, 2024 and 2025.</title>
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip0"><rect x="15.0" y="34" width="270" height="170" rx="10"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #111827; }
+    .num { font: 800 17px "Segoe UI", Arial, sans-serif; fill: #f2eee6; }
+    .title { font-weight: 800; font-size: 17px; letter-spacing: .5px; }
+    .ev { font-weight: 700; font-size: 22px; }
+    .ev2 { font-size: 16px; fill: #3b3a36; }
+    .det { font: 500 14px "Fira Code", Consolas, Menlo, monospace; fill: #3b3a36; }
+    .card { animation: deal .7s cubic-bezier(.34,1.4,.64,1) both; }
+    .c1 { animation-delay: .15s; } .c2 { animation-delay: .3s; }
+    .shine { animation: sweep 3.2s ease-in-out 1.2s infinite; }
+    @keyframes deal { from { opacity: 0; transform: translateY(24px) scale(.96); } to { opacity: 1; transform: none; } }
+    @keyframes sweep { 0% { transform: translateX(0); } 45%, 100% { transform: translateX(430px); } }
+    @media (prefers-reduced-motion: reduce) { .card, .shine { animation: none; } .shine { display: none; } }
+  </style>
+  <g class="card c0" style="transform-origin:150.0px 119.0px">
+    <g transform="rotate(-1.5 150.0 119.0)">
+      <rect x="21.0" y="42" width="270" height="170" rx="10" fill="#0b0f18" opacity=".55"/>
+      <rect x="15.0" y="34" width="270" height="170" rx="10" fill="#d6ff3f" stroke="#111827" stroke-width="2.5"/>
+      <rect class="shine" x="-65" y="34" width="60" height="170" fill="url(#shine)" clip-path="url(#clip0)"/>
+      <circle cx="49.0" cy="72" r="16" fill="#111827"/>
+      <text x="49.0" y="78" text-anchor="middle" class="num">1</text>
+      <text x="75.0" y="78" class="title">WINNER</text>
+      <text x="37.0" y="128" class="ev">Red Bull Basement</text>
+      <text x="37.0" y="154" class="ev2">Hackathon 2024</text>
+      <text x="37.0" y="184" class="det">with VibeOut</text>
+    </g>
+  </g>
+  <g class="card c1" style="transform-origin:450.0px 119.0px">
+    <g transform="rotate(1 450.0 119.0)">
+      <rect x="321.0" y="42" width="270" height="170" rx="10" fill="#0b0f18" opacity=".55"/>
+      <rect x="315.0" y="34" width="270" height="170" rx="10" fill="#fbfaf6" stroke="#111827" stroke-width="2.5"/>
+      
+      <circle cx="349.0" cy="72" r="16" fill="#111827"/>
+      <text x="349.0" y="78" text-anchor="middle" class="num">2</text>
+      <text x="375.0" y="78" class="title">2ND RUNNER-UP</text>
+      <text x="337.0" y="128" class="ev">Enduraverse'25</text>
+      <text x="337.0" y="154" class="ev2">top 6 teams across India</text>
+      <text x="337.0" y="184" class="det">with OnBoardX</text>
+    </g>
+  </g>
+  <g class="card c2" style="transform-origin:750.0px 119.0px">
+    <g transform="rotate(-0.5 750.0 119.0)">
+      <rect x="621.0" y="42" width="270" height="170" rx="10" fill="#0b0f18" opacity=".55"/>
+      <rect x="615.0" y="34" width="270" height="170" rx="10" fill="#fbfaf6" stroke="#111827" stroke-width="2.5"/>
+      
+      <circle cx="649.0" cy="72" r="16" fill="#111827"/>
+      <text x="649.0" y="78" text-anchor="middle" class="num">3</text>
+      <text x="675.0" y="78" class="title">QUALIFIED TWICE</text>
+      <text x="637.0" y="128" class="ev">Smart India Hackathon</text>
+      <text x="637.0" y="154" class="ev2">internal round</text>
+      <text x="637.0" y="184" class="det">2024 and 2025</text>
+    </g>
+  </g>
+</svg>

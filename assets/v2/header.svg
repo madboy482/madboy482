@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Nalin Vijayvargiya, aka madboy482</title>
+  <desc id="d">Backend-first full-stack developer. A heartbeat line draws across the banner.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#2b3648"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#d6ff3f" stop-opacity="0"/><stop offset=".12" stop-color="#d6ff3f"/><stop offset=".88" stop-color="#d6ff3f"/><stop offset="1" stop-color="#d6ff3f" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .name { font: 800 64px "Segoe UI", "Helvetica Neue", Arial, sans-serif; letter-spacing: -2px; fill: #f2eee6; }
+    .aka { font: 500 22px "Fira Code", "JetBrains Mono", Consolas, Menlo, monospace; fill: #b7c4d2; }
+    .aka b { fill: #d6ff3f; }
+    .status { font: 600 16px "Fira Code", Consolas, Menlo, monospace; fill: #d6ff3f; }
+    .note { font: 400 22px "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; fill: #111827; }
+    .in1 { animation: up .8s cubic-bezier(.23,1,.32,1) .1s both; }
+    .in2 { animation: up .8s cubic-bezier(.23,1,.32,1) .35s both; }
+    .in3 { animation: up .8s cubic-bezier(.23,1,.32,1) .6s both; }
+    .sticky { animation: drop .9s cubic-bezier(.34,1.4,.64,1) .9s both; transform-origin: 1010px 90px; }
+    .led { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes drop { from { opacity: 0; transform: translateY(-30px) rotate(-14deg); } to { opacity: 1; transform: rotate(-5deg); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .in1, .in2, .in3, .sticky, .led { animation: none; } .sticky { transform: rotate(-5deg); } }
+  </style>
+  <rect width="1200" height="320" rx="18" fill="#111827"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <g class="in1"><text x="56" y="98" class="name">Nalin Vijayvargiya</text></g>
+  <g class="in2"><text x="60" y="140" class="aka">aka <tspan fill="#d6ff3f">madboy482</tspan> · backend-first full-stack dev</text></g>
+  <g class="in3"><circle class="led" cx="66" cy="176" r="6" fill="#d6ff3f"/><text x="82" y="182" class="status">open to SDE roles · graduating 2027</text></g>
+  <g class="sticky">
+    <rect x="930" y="40" width="190" height="104" fill="#d6ff3f"/>
+    <rect x="985" y="30" width="80" height="22" fill="#f2eee6" opacity=".55" transform="rotate(4 1025 41)"/>
+    <text x="948" y="92" class="note">es lo que es</text>
+    <text x="948" y="124" class="note" style="font-size:15px;fill:#3b3a36">(it is what it is)</text>
+  </g>
+  <path d="M40,276 L80,276 L92,270 L104,276 L118,276 L126,284 L138,216 L150,294 L160,276 L190,276 L208,264 L226,276 L270,276 L310,276 L322,270 L334,276 L348,276 L356,284 L368,216 L380,294 L390,276 L420,276 L438,264 L456,276 L500,276 L540,276 L552,270 L564,276 L578,276 L586,284 L598,216 L610,294 L620,276 L650,276 L668,264 L686,276 L730,276 L770,276 L782,270 L794,276 L808,276 L816,284 L828,216 L840,294 L850,276 L880,276 L898,264 L916,276 L960,276 L1160,276" fill="none" stroke="#2b3648" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40,276 L80,276 L92,270 L104,276 L118,276 L126,284 L138,216 L150,294 L160,276 L190,276 L208,264 L226,276 L270,276 L310,276 L322,270 L334,276 L348,276 L356,284 L368,216 L380,294 L390,276 L420,276 L438,264 L456,276 L500,276 L540,276 L552,270 L564,276 L578,276 L586,284 L598,216 L610,294 L620,276 L650,276 L668,264 L686,276 L730,276 L770,276 L782,270 L794,276 L808,276 L816,284 L828,216 L840,294 L850,276 L880,276 L898,264 L916,276 L960,276 L1160,276" pathLength="1" fill="none" stroke="url(#fade)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1;0;0;-1" keyTimes="0;0.55;0.75;1" dur="4.5s" repeatCount="indefinite"/>
+  </path>
+  <circle r="6" fill="#d6ff3f" filter="url(#glow)">
+    <animateMotion dur="4.5s" repeatCount="indefinite" keyPoints="0;1;1;1" keyTimes="0;0.55;0.99;1" calcMode="linear" path="M40,276 L80,276 L92,270 L104,276 L118,276 L126,284 L138,216 L150,294 L160,276 L190,276 L208,264 L226,276 L270,276 L310,276 L322,270 L334,276 L348,276 L356,284 L368,216 L380,294 L390,276 L420,276 L438,264 L456,276 L500,276 L540,276 L552,270 L564,276 L578,276 L586,284 L598,216 L610,294 L620,276 L650,276 L668,264 L686,276 L730,276 L770,276 L782,270 L794,276 L808,276 L816,284 L828,216 L840,294 L850,276 L880,276 L898,264 L916,276 L960,276 L1160,276"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.55;0.6;1" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
